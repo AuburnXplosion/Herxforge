@@ -58,7 +58,7 @@ Everyone needs their own Barony 5.0.2, the same version of Herxforge, and the sa
 2. One player chooses **Play Game**, **New Adventurer**, **Host Online Party** and shares the room code.
 3. The others choose **Play Game**, **Lobby Browser**, **Enter Lobby Code**.
 
-You can't play with people on the normal game. Online play worked in tests on a local network but hasn't been tested over Steam yet, so please [report](../../issues) how it goes.
+You can't play with people on the normal game. Online play worked in tests so please [report](../../issues) how it goes.
 
 ## Good to know
 
