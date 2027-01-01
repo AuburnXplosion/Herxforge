@@ -1,0 +1,116 @@
+HERXFORGE
+
+An unofficial mod launcher for Barony, and a separate copy of Barony 5.0.2 with changes for modding. It is unofficial: Barony is made by Turning Wheel LLC, who have nothing to do with this copy. Your Steam game stays as it is.
+
+TO PLAY
+Double-click Herxforge.exe, press "Set up", then press Play. The first setup copies the game files out of your Steam folder into this one, which can take a few minutes and needs about 1 GB of space. After that it starts right away.
+Windows may say it does not know the program, because it is not signed with a paid certificate. Choose "More info", then "Run anyway".
+
+THE DEMO ADVENTURE
+"Try the demo adventure" starts The Midnight Bakery, a short game of its own with five floors, made with Herxforge's makers. It only switches the demo on for that game. Your own mods come back afterwards. "Look inside" opens a copy of it in the makers, so you can see how everything in it is made and change it.
+
+MAKING YOUR OWN MODS
+Open Herxforge.exe. Under "Make your own mod" are thirteen buttons: Make an item, Make a spell, Make a class, Make a race, Make a monster, Make a shop, Make a map, Write dialogue, Make a quest, Campaigns, Change loot, Make sounds and Write a script. They open inside the window and find Barony's files by themselves.
+- Your items are brand new and are added to the game's own. You can also make a mod for the normal game, which can only take over items Barony already has.
+- To draw an item, choose "Make an item", pick a base and look under "Look". "A blank grid" starts from nothing. Paint on the grid and the small preview turns it into 3D. For weapons, "Set the hand" marks where the hand holds it. For armor, the preview shows it on a body. The other parts of the item follow your drawing until you change them yourself.
+- To give an item special abilities, scroll to "Special abilities" while you make it. A throwing weapon can come back to your hand like the boomerang, and any weapon can set enemies on fire, poison, bleed, slow, blind, confuse, stun or push them, heal you, or ignore armor. Everything you wear or hold can also give things like levitation, faster healing or fire immunity. For a sword or axe that returns, start from a throwing weapon such as the tomahawk and draw it in any shape. Abilities need Herxforge.
+- To make a spell, choose "Make a spell". It is either a bolt that hits something or a spell on yourself. Set its damage, mana, casting time and effects such as fire, poison, stun, healing or speed, and draw its picture. Players learn it from a tome, which can be loot, be sold or be in a class's starting gear. A class can also know it from the start, and a magic staff you make can cast it. This needs Herxforge.
+- To make a class, choose "Make a class" and one of the game's classes to start from. Change its strength, skills, gear, gold and spells, and draw a picture for it if you like. Your own items can be part of its gear. In the game it stands at the end of the class list. It keeps the special abilities of the class it is built on, and if that one belongs to a DLC, players need that DLC to pick it. This needs Herxforge.
+- To make a race, choose "Make a race" and one of the game's races to start from. Give it a name, a picture, its own body, changes to its health and stats, and abilities such as floating or faster healing. It keeps the ways of the race it is built on, and a DLC race needs its DLC. This needs Herxforge.
+- To give a monster its own body, choose "Make a monster", pick a creature, and under Look choose "Its own body, just for this monster". Tint it, or draw each part on a grid of pixels. It moves like that creature, or you give it movements of your own under "Animations": walking, attacking, being hurt, dying and more, with a preview. It can also have its own sounds. The others of its kind stay as they are. This needs Herxforge.
+- To turn a monster into a boss, open "Boss fight" while you make it. It gets a health bar with its name and up to four phases. In each phase it can call helpers, cast spells, get faster or stronger, heal once and say something. It can also have moves: charge at somebody, jump, mark dangerous places on the floor, or swell up and burst. A picture from above shows each move. Under "What it looks like" you give a move its effects, such as flames, smoke, ice or sparks: ready-made ones, your own drawings or models. They fill exactly the place that is hit. Ready-made fights help you begin. This needs Herxforge.
+- To make a map, choose "Make a map". "Start with rooms" makes up a small dungeon, or start with solid rock or a copy of one of the game's own maps. Dig rooms on the grid, then place doors, monsters, chests, traps, levers and lights, and your own items, monsters and shopkeepers. "Look around in 3D" walks through it, and the check below the map tells you, for example, when the way out can't be reached. Choose which floor it replaces, or make it a side map behind a portal. "Play this map" saves the mod and starts the game right there. Maps also work in the normal game, except for your own items lying on them and the choice of music. A chest can have things that are surely in it, or hold only what you choose, such as a key or an item of your own. A table can be left plain.
+- To make people talk, choose "Write dialogue". Pick who speaks and when, write the lines, and give the player answers to choose from. An answer can lead to another line, give or take an item or gold, open a door or start a fight. You can write books there too. Conversations need Herxforge. Everyone in the game sees them.
+- To make a quest, choose "Make a quest". The goals are to defeat, find, reach or talk to something, and the rewards are gold, experience or items. A conversation can start and finish it. The party shares it, and up to three quests show on the screen. Make sure monsters can't kill the person who gives it. This needs Herxforge.
+- To make a whole adventure, choose "Campaigns". It is a game of its own with its own first floor, its own floors in your order, a story and an ending, such as beating your boss. "Play this campaign" saves the mod and starts it. Players find it under Play Game, "Campaigns". There are ready-made starts for a five-floor adventure, a boss rush and an arena with waves. This needs Herxforge. A campaign with waves can't be saved halfway.
+- To write a script, choose "Write a script". A script is a small program that makes your own rules, for example gold for every tenth kill. You can write it in Lua, JavaScript or TypeScript, with the commands of the S.A.M Framework. Ready-made examples help you begin, the page lists every command and points out mistakes, and "Test in the game" starts a new game with it. Your own items, spells, classes, races and monsters can be used by their names. Scripts need Herxforge or, without things that only Herxforge knows, the S.A.M Framework.
+- "Game items" at the top of the makers lists every weapon, shield, armor and piece of jewelry of the game with its real numbers. Search, sort and compare them, or start your own item from one.
+- To change sounds or music, choose "Make sounds" and pick one of the game's sounds or tracks. Load a file (MP3, WAV, OGG, FLAC or M4A), record with a microphone, make a sound with sliders or write a tune on a grid. You can cut it, set the volume and listen to the game's own. A sound effect can be up to 60 seconds, music up to 10 minutes, and all sounds of one mod together about 34 MB. Changing the game's own sounds also works in the normal game. "New sound" and "New music" add ones that replace nothing, for your monsters, maps and boss fights, and need Herxforge. If you share a mod, only use sounds you made or may share.
+- To change how the world looks, open "Looks" at the top of the makers: walls, floors, things on the map, pictures and icons. Draw them or load files, also many at once. The title and loading screens can't be changed. If you share a mod, only use pictures you made or may share.
+- Your work is kept while you go. "Check and save", then "Save to Herxforge", puts the mod into your list and switches it on. Then go back and press Play.
+- To change a mod later, choose it in the list and press "Edit in the makers". "Working on" at the top of the makers switches between your mods and starts a new one.
+- To change a mod that was not made here, press "Open a mod" in the makers, or choose it in the list and press "Edit in the makers". You work on a copy, so the original stays as it is, and everything the makers don't know is copied over unchanged. A mod from the Workshop belongs to its author: ask before you share your version.
+- To see a new item quickly, start a new game with cheats allowed in the game settings, open the console and type /spawnitem and the item's name.
+- "Download as zip" makes a file you can send to others. Mods with brand-new items need Herxforge.
+- "Save project file" makes a backup you can open again, also on another PC. The projects themselves are in the folder makers-data.
+- The makers use Microsoft Edge WebView2, which comes with Windows 11 and most Windows 10 PCs. If it is missing, Herxforge tells you what to do.
+
+THE LAUNCHER
+Herxforge.exe finds your Steam Barony, copies the files, adds and removes mods, switches them on and starts the game.
+- Tick a mod to switch it on. Ticked mods load when the game starts, from top to bottom, and it is the same list as in the game's own mod menu.
+- Click a mod to see its picture, what it holds and what its maker wrote about it. Your own mod can have that too: put a picture called preview.png and a text called README.txt into its folder. The makers do it for you.
+- A red line can mean that two switched-on mods change the same thing, for example the same map. Both still load, but for that one thing only the lower mod in the list counts. "Move up" and "Move down" change the order.
+- "Mod sets" keeps the ticked mods and their order under a name, so you can switch between, say, a set for playing alone and one for playing with friends.
+- "Play with a friend" shows a short code for the mods you have ticked. Your friend pastes it into the same window, sees what is missing or different, and switches to the same mods in the same order. The code holds the names of the mods and a check of their files, nothing about you.
+- "Mod sets", then "Copy link to a set", makes a mod pack: a link you can send to others. Opening it, or pasting it into "Play with a friend", lists its mods and what is missing. "Get all and switch" subscribes your Steam account to the missing Workshop mods named there, waits for the downloads and ticks the pack in its order. Nothing happens before you press it, and your old ticks are kept as a set. The list shows the names Steam knows, because the names in a pack come from whoever made it. Links open by a click only if you allowed that; Help switches it on or off. Switch it off before you delete the Herxforge folder.
+- "Add a mod" takes a zip or a folder. You can also drop one onto the window. Programs and other files that Barony mods don't use are refused.
+- "Share as a zip" makes a clean zip of a mod that you can send to others.
+- "More", then "Write feedback", shows you exactly what it would send about a mod before you copy it. Names and addresses are taken out of the game's log.
+- "Help" has this guide, the game's log, a way to report a problem, and the look for new versions.
+
+NEW VERSIONS
+Once a day, when you start it, the launcher looks on Herxforge's GitHub page for a new version. If there is one, a button appears at the bottom right. Nothing is installed before you press it and say yes. Every file is checked against a signature first, and your saves, settings and mods stay as they are. Looking sends nothing about you, but GitHub sees your internet address, as with any web page. To switch it off, choose "Help", then "Look for new versions once a day".
+
+WORKSHOP MODS
+Subscribe on Barony's Workshop page in Steam. Once Steam has downloaded the mod, it appears in the launcher's list with the note "from Steam". Tick it there like any other mod. Steam must be running when you play. To remove it, unsubscribe in Steam. To show the titles, the launcher asks Steam's public web address and sends only the numbers of those mods. "Add a mod", then "Copy a Workshop mod" makes a copy that works without Steam and does not change when the author changes the mod. Uploading to the Workshop is only possible with the normal game.
+
+MODS MADE FOR S.A.M
+The S.A.M Framework ("Support All Mods") is a community project by spider12223 that lets mods add classes, races, items and scripts. Herxforge 1.6 has S.A.M 3.20.0 inside, so mods made for it run here next to mods made with Herxforge. Subscribe to them on the Workshop or add their zip, and tick them like any other mod. You don't need S.A.M itself, and its Workshop page doesn't have to be ticked.
+- What was tried: Catfolk, Playable Baron Herx, Fellowship, Trade Mod, Monster Hunter Class, Runeweaver, Class: Summoner, VanillaPlus and Linked together. A mistake that a mod has under S.A.M is there in Herxforge too.
+- A mod that needs a newer S.A.M than 3.20.0 may not work before Herxforge has it too. Herxforge says so in red in its list.
+- Scripts of mods can change the game, but they can't open your files or the internet. They can keep small data of their own in the Herxforge folder. A script that runs without end is stopped.
+- If something goes wrong, sam_log.txt in the Herxforge folder says which mod and which line it was.
+- Online, everybody needs the same mods, as always. S.A.M's mods are made for up to four players. In a bigger party, a mod may leave out players five to eight.
+
+ACHIEVEMENTS
+Achievements you earn here stay in this copy. They unlock things here and never count on your Steam account. Nothing is earned with cheats, with new items or classes, with scripts, or with mods that change levels or rules.
+
+YOUR DLC AND UNLOCKS
+Have Steam running and signed in when you start this copy. It asks Steam which DLC you own and which achievements you have earned, because those unlock race and class combinations. It only reads them, and never writes any back. Earned unlocks are then remembered here, but DLC needs Steam running each time. The lines about [STEAM] in log.txt say what Steam answered.
+Your compendium pages are copied over once. Your saved games and settings are not copied.
+
+PLAYING ONLINE WITH FRIENDS
+Each of you needs your own Barony on Steam (version 5.0.2) and Herxforge, with the same mods switched on ("Play with a friend" in the launcher helps). Version 1.6 only plays with 1.6, so everybody needs it.
+1. Both of you: start Steam, sign in, then start Herxforge.
+2. One of you hosts: Play Game, New Adventurer, then Host Online Party. A room code of 5 letters shows in the lobby. Send it to your friend.
+3. The other one joins: Play Game, Lobby Browser, then Enter Lobby Code. The lobby should also show in the ONLINE list there.
+4. The host can change the rules in the lobby settings under "Sliders": enemy health and damage, items on the floor, hunger, experience and gold. Traps, poison and burning don't follow the damage slider. It also works when you play alone.
+5. A party can have up to 8 people over a network. The host picks 2 to 8 in the lobby settings; it starts at 4. One screen still shows up to 4 players.
+6. Set yourselves to ready and play. If your mods are not the same, a yellow line in the lobby chat says which ones differ.
+A Steam invite only works if your friend already has Herxforge open. If it is closed, Steam opens the normal Barony, which cannot join.
+These lobbies are kept apart from the normal game. Normal players don't see them, and the two games refuse each other.
+Steam shows that you are playing Barony, and counts the time.
+If it doesn't work, close the game on both PCs and keep log.txt from both folders. The lines about [STEAM] and [STEAM Lobbies] say what happened. You can report it at https://github.com/AuburnXplosion/Herxforge/issues. That page is public, so look through the log for your name first.
+
+SHARING HERXFORGE
+Send people to https://github.com/AuburnXplosion/Herxforge, or give them the zip you got, never your own folder. Your folder has the game's art and sound in it, and those belong to Barony's makers. The zip has none of that, so your friend's copy gets them from their own Steam Barony.
+They unzip it into a new folder outside Steam and double-click Herxforge.exe.
+
+REMOVING IT
+Delete the Herxforge folder. Your saves and mods in it go too, so copy out what you want to keep. Your Steam game is not touched.
+
+WHAT IS DIFFERENT
+- Mods can add truly new weapons, armor and jewelry (made with the makers in Herxforge). There is room for 262,144 of them, and for about 30,000 new shapes. Many detailed shapes need a lot of memory.
+- Mods with new shapes load fast instead of freezing the window.
+- A custom monster file can give that one monster its own body: put "special_npc": "your_key" under "properties", and add the key to data/monster_data.json.
+- Better: data/custom-bodies/<any name>.json with {"version": 1, "bodies": {"your_key": {"models": {"<path of the game's model>": "<path of your .vox>"}}}}, and "body": "your_key" under "properties" of the custom monster file. It works for every creature.
+- Mods for the S.A.M Framework run, with their classes, races, items, spells and scripts.
+- New classes: data/custom-classes/<any name>.json. The makers write it for you. A saved character of such a class goes on as the class it is built on if the mod is off.
+- New spells: data/custom-spells/<any name>.json. The makers write it for you. A saved character forgets a spell whose mod is off.
+- Races: data/custom-races. Quests: data/custom-quests. Campaigns: data/campaigns. Boss fights are a "boss" part in the custom monster file. The makers write them for you.
+- Play Game also has "Waves", an arena with one group of monsters after the other, and "Daily", a dungeon that is the same for everybody with the same Herxforge and mods on that day. Results stay on your PC.
+- Maps: data/custom-maps/<any name>.json chooses music and puts mod items on a map. Several mods that each replace other floors work together. A map reached through a portal is kept in saved games.
+- Conversations: data/custom-dialogue/<any name>.json. The makers write it for you.
+- Start options: -map=<name> -startfloor=<number> -quickstart=<class> starts the game on a map.
+- Damaged or badly made mod files are skipped with a line in log.txt, where the normal game may crash.
+- A save that knows a missing spell, or a mod with a sound list that is too long, no longer breaks the game.
+
+WHAT DOES NOT WORK HERE
+- Uploading to the Steam Workshop, and the online scoreboards.
+- Playing with people on the normal game.
+- Voice chat, sound effects such as echo, and the bard's instrument music.
+
+GOOD TO KNOW
+- Saves, settings and mods for this copy live in this folder, apart from Steam's. Mods in the Steam game's own mods folder are copied over once.
+- To copy the game files again, delete setup-done.txt and start it again. Do that only while your Steam game is still version 5.0.2. A newer game's files may not fit this program.
+- Don't share this folder once the game files are in it. They belong to Barony's makers. The Herxforge zip may be shared, together with THIRD-PARTY-LICENSES.txt.
