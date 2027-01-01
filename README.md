@@ -1,6 +1,6 @@
 # Herxforge
 
-**Make your own Barony items, monsters, classes and maps, then press Play.** You draw and click. No coding needed.
+**Make your own Barony items, monsters, bosses, maps and whole adventures, then press Play.** You draw and click. No coding needed.
 
 Herxforge is an unofficial mod launcher and mod maker for [Barony](https://store.steampowered.com/app/371970/Barony/). It comes with its own changed copy of the game program, so mods can add things the normal game can't. Your Steam game stays as it is.
 
@@ -13,23 +13,38 @@ Herxforge is an unofficial mod launcher and mod maker for [Barony](https://store
 
 ## What you can make
 
-- **Items:** brand-new weapons, armor and jewelry, drawn on a grid that turns into 3D.
-- **Special abilities:** weapons that burn, poison or stun, throwing weapons that come back to your hand, and gear that lets you levitate or heal faster.
-- **Monsters:** change a creature's strength and gear, or draw it a new body.
-- **Classes:** choose the stats, skills, spells, gold and starting gear.
+- **Items:** brand-new weapons, armor and jewelry, drawn on a grid that turns into 3D. Give them special abilities, such as setting enemies on fire, coming back when thrown or levitation.
+- **Spells, classes and races:** choose their numbers, powers, starting gear and look.
+- **Monsters and bosses:** draw and animate a body, then build a boss fight with phases, moves and effects.
 - **Maps:** dig rooms, place doors, traps, chests and monsters, walk through in 3D, then play it.
-- **Dialogue:** conversations with choices that can give items, open doors or start fights.
-- **Shops, loot, sounds and music:** change what the game has or add your own.
+- **Dialogue and quests:** conversations with choices, and quests with goals and rewards.
+- **Campaigns:** put your maps, story and final boss together into a game of its own.
+- **Shops, loot, sounds, music and looks:** change what the game has or add your own.
+- **Scripts:** if you like to code, write your own rules in Lua, JavaScript or TypeScript. Examples help you start.
 
-You can also open a mod you already have and change a copy of it. Workshop mods you subscribe to show up in Herxforge too.
+You can also open a mod you already have and change a copy of it.
 
 | Draw a monster | Make a map |
 | --- | --- |
 | ![Drawing a goblin's arm, with a preview of its whole body](pictures/draw-a-monster.png) | ![A dungeon seen from above in the map maker](pictures/make-a-map.png) |
 | **Give items special abilities** | **Walk through it in 3D** |
 | ![Choosing special abilities for an item](pictures/special-abilities.png) | ![Looking around a map in 3D](pictures/walk-in-3d.png) |
-| **Write dialogue** | |
-| ![A conversation with choices and a preview](pictures/write-dialogue.png) | |
+| **Write dialogue** | **Write a script** |
+| ![A conversation with choices and a preview](pictures/write-dialogue.png) | ![A short script that gives gold on every new floor](pictures/write-a-script.png) |
+
+## Try the demo adventure
+
+Press **Try the demo adventure** to play The Midnight Bakery, a five-floor campaign made with Herxforge. An old baker's sourdough has crowned itself king, and you have to take the cellar back. **Look inside** opens a copy in the makers, so you can see how it's made and change it.
+
+| The bakery cellar | A boss fight |
+| --- | --- |
+| ![A cellar with tables, ovens and a bread monster](pictures/demo-cellar.png) | ![Baron Burnt filling the room with flames](pictures/demo-boss.png) |
+
+## Play mods made by others
+
+- **Workshop mods:** subscribe on Steam, and they show up in Herxforge. Tick the ones you want.
+- **S.A.M mods:** Herxforge 1.6 has the [S.A.M Framework](https://github.com/spider12223/SAM-Framework) 3.20.0 by spider12223 built in, so mods made for it run without installing it. Nine were tried: Catfolk, Playable Baron Herx, Fellowship, Trade Mod, Monster Hunter Class, Runeweaver, Class: Summoner, VanillaPlus and Linked together. Others may need fixes, so please [report](../../issues) problems here first, not to S.A.M's maker.
+- **Mod sets and packs:** save a set of mods under a name, or share it as a link.
 
 ## What you need
 
@@ -42,11 +57,13 @@ Herxforge contains none of Barony's art, sound, music or maps. It copies them fr
 
 ## Set it up
 
-1. Download the Herxforge zip from the [latest release](../../releases/latest). Skip the files called "Source code". GitHub adds those by itself.
+1. Download the newest Herxforge zip from the [latest release](../../releases/latest). Skip the files called "Source code". GitHub adds those by itself.
 2. Right-click the zip, choose **Extract All**, and put the folder anywhere outside Steam.
 3. Open the folder and double-click **Herxforge.exe**.
 4. Press **Set up** and wait a few minutes while it copies the game files.
-5. Press **Play**, or pick something under **Make your own mod**.
+5. Press **Play**, try the demo, or pick something under **Make your own mod**.
+
+**Already have Herxforge?** Close it, then copy everything from the new folder into your old one and let Windows replace the files. Your mods, saves and settings stay.
 
 **Windows will probably warn you.** It shows "Windows protected your PC" for programs it doesn't know, and Herxforge isn't signed with a paid certificate. If you're happy to run it, choose **More info**, then **Run anyway**. Only download Herxforge from this page.
 
@@ -54,9 +71,12 @@ Herxforge contains none of Barony's art, sound, music or maps. It copies them fr
 
 Everyone needs their own Barony 5.0.2, the same version of Herxforge, and the same mods ticked in the same order.
 
-1. Everyone starts Steam, then Herxforge, then presses **Play**.
-2. One player chooses **Play Game**, **New Adventurer**, **Host Online Party** and shares the room code.
-3. The others choose **Play Game**, **Lobby Browser**, **Enter Lobby Code**.
+1. Everyone starts Steam and opens Herxforge. Press **Play with a friend**. One of you sends the code it shows, and the others paste it to switch to the same mods.
+2. Everyone presses **Play**.
+3. One player chooses **Play Game**, **New Adventurer**, **Host Online Party** and shares the room code.
+4. The others choose **Play Game**, **Lobby Browser**, **Enter Lobby Code**.
+
+A party can have up to 8 players. The host picks the number in the lobby settings. S.A.M mods are made for up to 4. Version 1.6 only plays with 1.6, so everyone needs to update.
 
 You can't play with people on the normal game. Online play worked in tests so please [report](../../issues) how it goes.
 
@@ -79,4 +99,4 @@ Please don't ask Barony's makers for help with Herxforge.
 
 ## Licenses
 
-Herxforge's game program is a changed version of [Barony's open source code](https://github.com/TurningWheel/Barony), Copyright (c) 2013-2020 Turning Wheel LLC, used under the BSD 2-Clause License. That license and the ones for all other included software are in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt). Barony and its name, art and sound belong to their owners.
+Herxforge's game program is a changed version of [Barony's open source code](https://github.com/TurningWheel/Barony), Copyright (c) 2013-2020 Turning Wheel LLC, used under the BSD 2-Clause License. That license and the ones for all other included software are in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt). The built-in S.A.M Framework is Copyright (c) 2026 spider12223, used under the MIT License. Its maker has nothing to do with Herxforge. Barony and its name, art and sound belong to their owners.
